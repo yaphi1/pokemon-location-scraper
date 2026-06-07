@@ -1,0 +1,12 @@
+{
+  "name": "pokemon-location-scraper",
+  "version": "1.0.0",
+  "description": "Scrape Pokemon location data for Galar using Puppeteer and Firefox.",
+  "main": "scrape-galar.js",
+  "scripts": {
+    "start": "node scrape-galar.js"
+  },
+  "dependencies": {
+    "puppeteer": "^25.1.0"
+  }
+}
